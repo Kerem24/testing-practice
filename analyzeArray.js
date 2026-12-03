@@ -5,8 +5,8 @@ function analyzeArray(array) {
     }, 0) / array.length,
   );
 
-  const min = Math.min(array);
-  const max = Math.max(array);
+  const min = Math.min(...array);
+  const max = Math.max(...array);
   const length = array.length;
 
   return {
