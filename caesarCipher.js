@@ -8,3 +8,5 @@ function caesarCipher(text, shift) {
     );
   });
 }
+
+export default caesarCipher;
